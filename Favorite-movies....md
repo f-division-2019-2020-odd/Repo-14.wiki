@@ -4,7 +4,7 @@
 1. Super 30
 1. 3 idiots
 1. Friend Request
-1. Hacyksaw Ridge
+1. Hacksaw Ridge
 1. Fury
 1. Gully Boy
 1. Avengers:Infinity war
