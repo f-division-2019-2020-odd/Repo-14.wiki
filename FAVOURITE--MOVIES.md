@@ -1,0 +1,13 @@
+# FAV MOVIES
+
+***
+
+|SL.NO|MOVIES|REASON|
+|--|--|--|
+|1|3IDIOTS|LIFE OF STUDENTS|
+|2|URI|PATRIOTISM |
+|3|GAZZI ATTACK|TECHNICAL SKILLS|
+
+
+
+![URI](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFN87p2Qzz3KXGURDTBGgts94_lWSDHmgfKrDPUTu0OB71LiHA)
