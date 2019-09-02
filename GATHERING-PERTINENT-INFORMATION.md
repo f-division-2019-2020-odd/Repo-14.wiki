@@ -44,7 +44,9 @@ https://youtu.be/DYM9kJFZgmg
 This is a fully automatic can crusher which is based of the Arduino Uno Micro Controller. I designed, engineered and fabricated this device from nothing more than my own ideas. It will crush tall, small, thin and basically any type of canned beverage due to the fact that it sits vertical rather than horizontal like most other automatic crushers. There is no need to carefully place cans in a hopper, just long bomb them from the other side of the shop.
 
 https://youtu.be/JZrjqLB961o
-
+It is automatic, pneumatic can crushing machine in which the can to be crushed is placed in the container. when the switch 
+is turned on ,motor connected with gear rotates and hence the I shaped cylinder like crushing unit square base crushes the bottles,cans and cups.
+ 
 https://youtu.be/1QxnTnaB4Us
 
 https://youtu.be/B1aQJFModws
