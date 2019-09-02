@@ -49,6 +49,8 @@ is turned on ,motor connected with gear rotates and hence the I shaped cylinder 
  
 https://youtu.be/1QxnTnaB4Us
 It is manual crushing machine which consists of small wooden planks.In inside part of the wooden Planck there is a circular structure on both the opposite sides of plank just to hold the cans or the cups.After placing the cans in the circular structure inside the planks both the wooden blocks have to pressed with strong force that results in crushing of cups.
+https://youtu.be/PdGrTZt7FmU
+It is also an manual crushing machine made up of pvc pipe,wood,steel bar. when the crank is pulled with strong force the can,cups kept below it gets crushed. 
 
 https://youtu.be/B1aQJFModws
 
