@@ -9,8 +9,7 @@ This is project about finding an efficient and effective way to minimize the vol
   # CASE STUDY 
 
  ## 1.NEED STATEMENT :
-                                                                                                   A canteen is planning to send its used cups to a recycled plant. The cups need to be crushed as to decrease the volume occupied during transportation. Design a low-cost solution for the same.
-
+A canteen is planning to send its used cups to a recycled plant. The cups need to be crushed as to decrease the volume occupied during transportation. Design a low-cost solution for the same.
 ## 2.DESIGNERS:
 VARUN MH, RAHUL, CHIDANAND, MAX
 
