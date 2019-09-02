@@ -1,4 +1,11 @@
+# NECESSITY
 
+•	Projects like these are the need of the hour as we can see the extent of usage of plastic and other polluting/potentially harmful substances and the lack of proper waste management systems to compensate for such problems.
+•	Recycling of such materials is very important while at the same time is rather a challenging task.
+•	The most important problem is the space and volume required by these cups which can reduce the efficiency of recycling and more importantly demote it.
+•	While manual methods and other conventional type of conversions can be an increasingly tedious task, methods like these can solve this problem, thereby increasing the overall efficiency and decreasing time for such tasks.
+•	There’s also a need for easy transportation of waste cups from the site of generation to the site of recycling.
+•	To address such issues and to help create a better environment, such projects are most necessary thereby making the world a better place to live.   
 # HISTORY
 On Jan.3, 1950 H.B. HAIT invented Cup crusher machine. His invention relates to a cup crusher and a removable wastepaper cup container and relates particularly to a crusher and removable wastepaper cup holder embodied with a water drinking fountain.
 Paper cups have been used to hold water from which a person could drink water obtained from a refillable water cooler. After the cups have been used , they usually have been thrown into a container or waste paper basket, and during the time that many cups are used, as on warm days, it has been necessary to frequently clean out the waste cups; otherwise they overflow from the container. This is especially true where soft drinks are purchased from automatic dispensers and where the machine may not be serviced for a relatively long period of time and under such conditions the waste cups create a nuisance.
@@ -14,15 +21,8 @@ The largest advance in cone crusher reliability has been seen in the use of hydr
 # CRUSHER
 
 A crusher is a machine designed to reduce large rocks into smaller rocks, gravel, or rock dust.
-Crushers may be used to reduce the size, or change the form, of waste materials so they can be more easily disposed of or recycled, or to reduce the size of a solid mix of raw materials (as in rock ore), so that pieces of different composition can be differentiated. Crushing is the process of transferring a force amplified by mechanical advantage through a material made of molecules that bond together more strongly, and resist deformation more, than those in the material being crushed do. Crushing devices hold material between two parallel or tangent solid surfaces, and apply sufficient force to bring the surfaces together to generate enough energy within the material being crushed so that its molecules separate from (fracturing), or change alignment in relation to (deformation), each other. The earliest crushers were hand-held stones, where the weight of the stone provided a boost to muscle power, used against a stone anvil. Querns and mortars are types of these crushin devices.   
-# NECESSITY
-
-•	Projects like these are the need of the hour as we can see the extent of usage of plastic and other polluting/potentially harmful substances and the lack of proper waste management systems to compensate for such problems.
-•	Recycling of such materials is very important while at the same time is rather a challenging task.
-•	The most important problem is the space and volume required by these cups which can reduce the efficiency of recycling and more importantly demote it.
-•	While manual methods and other conventional type of conversions can be an increasingly tedious task, methods like these can solve this problem, thereby increasing the overall efficiency and decreasing time for such tasks.
-•	There’s also a need for easy transportation of waste cups from the site of generation to the site of recycling.
-•	To address such issues and to help create a better environment, such projects are most necessary thereby making the world a better place to live.   
+Crushers may be used to reduce the size, or change the form, of waste materials so they can be more easily disposed of or recycled, or to reduce the size of a solid mix of raw materials (as in rock ore), so that pieces of different composition can be differentiated. Crushing is the process of transferring a force amplified by mechanical advantage through a material made of molecules that bond together more strongly, and resist deformation more, than those in the material being crushed do. Crushing devices hold material between two parallel or tangent solid surfaces, and apply sufficient force to bring the surfaces together to generate enough energy within the material being crushed so that its molecules separate from (fracturing), or change alignment in relation to (deformation), each other. The earliest crushers were hand-held stones, where the weight of the stone provided a boost to muscle power, used against a stone anvil. Querns and mortars are types of these crushing devices. 
+![](http://www.ncjpn.com/wp-content/uploads/2017/02/img_crushers02.png)  
                                                                 
 # EXISTING SOLUTIONS
 
