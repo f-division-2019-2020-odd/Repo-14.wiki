@@ -48,6 +48,7 @@ It is automatic, pneumatic can crushing machine in which the can to be crushed i
 is turned on ,motor connected with gear rotates and hence the I shaped cylinder like crushing unit square base crushes the bottles,cans and cups.It will crush tall,small,thin cans.
  
 https://youtu.be/1QxnTnaB4Us
+It is manual crushing machine which consists of small wooden planks.In inside part of the wooden Planck there is a circular structure on both the opposite sides of plank just to hold the cans or the cups.After placing the cans in the circular structure inside the planks both the wooden blocks have to pressed with strong force that results in crushing of cups.
 
 https://youtu.be/B1aQJFModws
 
