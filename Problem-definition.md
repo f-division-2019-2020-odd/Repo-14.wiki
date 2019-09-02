@@ -21,6 +21,8 @@ CANTEEN
 
 
 | QUESTIONS SUCH AS: | OBJECTIVES | CONSTRAINTS | FUNCTIONS |
+| ------------------ | ---------- | ----------- | --------- |
+| What should be the final cost of the Cup crusher? |   | Yes |   |
 
 
 
