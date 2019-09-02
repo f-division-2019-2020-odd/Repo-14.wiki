@@ -52,3 +52,16 @@ https://youtu.be/B1aQJFModws
 https://youtu.be/8RH0hXiHS60
 
 https://youtu.be/AOgko7mZH1c
+
+# Components used:
+SL NO	COMPONENTS USED	MECHANISM
+	LINKS
+1.	Arduino UNO	Microcontroller.	forum.arduino.cc
+
+2.	DC Motors	Electromagnetic Induction.	mechatronics.com
+3.	Battery
+	To store backup power using chemical energy.	mechatronics.com
+4.	Hard supporting base	To support against pressing arm	instructables.com
+5.	IC Circuits	To complete circuits for proper working.	mechatronics.com
+6.	Strong arms	To crush cups.	engineersgarage.com
+7.	Hard casing 	To protect the inner mechanisms from external wear.	engineersgarage.com
