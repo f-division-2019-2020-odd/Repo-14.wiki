@@ -45,7 +45,7 @@ This is a fully automatic can crusher which is based of the Arduino Uno Micro Co
 
 https://youtu.be/JZrjqLB961o
 It is automatic, pneumatic can crushing machine in which the can to be crushed is placed in the container. when the switch 
-is turned on ,motor connected with gear rotates and hence the I shaped cylinder like crushing unit square base crushes the bottles,cans and cups.
+is turned on ,motor connected with gear rotates and hence the I shaped cylinder like crushing unit square base crushes the bottles,cans and cups.It will crush tall,small,thin cans.
  
 https://youtu.be/1QxnTnaB4Us
 
