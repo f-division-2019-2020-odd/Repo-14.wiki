@@ -63,3 +63,5 @@ https://youtu.be/AOgko7mZH1c
 | 5. | I C Circuits | To complete circuits for proper working. | mechatronics.com |
 | 6. | Strong arms | To crush cups. | engineersgarage.com |
 | 7. | Hard casing  | To protect the inner mechanisms from external wear. | engineersgarage.com |
+| 8. |Hydraulic jack|To crush the cups|----|
+| 9. |Metallic bars, rods|To give structure and strength|----|
