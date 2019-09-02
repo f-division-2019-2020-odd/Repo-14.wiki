@@ -6,5 +6,16 @@ This is project about finding an efficient and effective way to minimize the vol
 
 ![](https://s3.amazonaws.com/mclanahan.com/images/Products/Dry/Primary-Crushers/Jaw-Crushers/_resizeMedium/McLanahan_Jaw_Crusher.jpg?mtime=20180912144907)
 
+  # CASE STUDY 
 
+ ## 1.NEED STATEMENT :
+                                                                                                   A canteen is planning to send its used cups to a recycled plant. The cups need to be crushed as to decrease the volume occupied during transportation. Design a low-cost solution for the same.
 
+## 2.DESIGNERS:
+VARUN MH, RAHUL, CHIDANAND, MAX
+
+## 3.CLIENTS:
+CANTEEN
+
+## 4.USERS:
+CANTEEN
