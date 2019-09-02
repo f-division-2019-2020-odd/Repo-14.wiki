@@ -22,7 +22,7 @@ CANTEEN
 
 | QUESTIONS SUCH AS: | OBJECTIVES | CONSTRAINTS | FUNCTIONS |
 | ------------------ |   :----:   |    :---:    |   :---:   |
-| What should be the final cost of the Cup crusher? |   | Yes |   |
+| What should be the final cost of the Cup crusher? | - | Yes |   |
 | How many cups should be crushed at once? |   | Yes |   |
 | What is the range of cup sizes that need to be crushed? |   |   | Yes |
 | Is there a need for seperate storage for crushed cups? |   |   | Yes |
