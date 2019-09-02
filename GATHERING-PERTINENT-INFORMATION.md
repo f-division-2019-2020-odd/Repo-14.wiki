@@ -27,7 +27,7 @@ Crushers may be used to reduce the size, or change the form, of waste materials 
 # EXISTING SOLUTIONS
 
 Many attempts have been made to find solutions to above mentioned problems, a few are mentioned below;    
- https://youtu.be/CuKyVAz79UE
+https://youtu.be/CuKyVAz79UE
 
 https://youtu.be/OIS4RezGsQ0
 
@@ -35,3 +35,4 @@ https://youtu.be/hSHm04S7tNk
 
 https://youtu.be/01JCnnaqnMU
 
+https://youtu.be/DYM9kJFZgmg?list=RDQMGx3S7YriC3I
