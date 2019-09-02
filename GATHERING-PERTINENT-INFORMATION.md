@@ -39,4 +39,7 @@ https://youtu.be/DYM9kJFZgmg?list=RDQMGx3S7YriC3I
 
 # DIY PROJECTS
 
+https://youtu.be/d3owLH441QQ
+
+https://youtu.be/DYM9kJFZgmg
 
