@@ -24,8 +24,8 @@ Crushers may be used to reduce the size, or change the form, of waste materials 
 •	There’s also a need for easy transportation of waste cups from the site of generation to the site of recycling.
 •	To address such issues and to help create a better environment, such projects are most necessary thereby making the world a better place to live.   
                                                                 
+# EXISTING SOLUTIONS
 
-
-
- 
+Many attempts have been made to find solutions to above mentioned problems, a few are mentioned below;    
+ https://youtu.be/L9rQ3SJzuWQ
 
