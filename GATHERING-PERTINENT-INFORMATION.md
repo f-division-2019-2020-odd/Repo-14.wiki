@@ -1,5 +1,5 @@
-# GATHERING PERTINENT INFORMATION
-## HISTORY
+
+# HISTORY
 On Jan.3, 1950 H.B. HAIT invented Cup crusher machine. His invention relates to a cup crusher and a removable wastepaper cup container and relates particularly to a crusher and removable wastepaper cup holder embodied with a water drinking fountain.
 Paper cups have been used to hold water from which a person could drink water obtained from a refillable water cooler. After the cups have been used , they usually have been thrown into a container or waste paper basket, and during the time that many cups are used, as on warm days, it has been necessary to frequently clean out the waste cups; otherwise they overflow from the container. This is especially true where soft drinks are purchased from automatic dispensers and where the machine may not be serviced for a relatively long period of time and under such conditions the waste cups create a nuisance.
 In industries, crushers are machine which are used to compress material into small fractional chunks or denser masses. Throughout most of industrial history, the greater part of crushing occurred under muscle power as the application of force by means of hammer and other tools.
