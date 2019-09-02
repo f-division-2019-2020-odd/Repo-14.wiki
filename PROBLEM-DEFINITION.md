@@ -36,6 +36,76 @@ CANTEEN
 
 
 
+ 
+QUESTIONS                             
+SUCH AS	
+OBJECTIVES	
+CONSTRAINTS	
+FUNCTIONS
+What should be the final cost of the 
+Cup crusher?
+How many cups should be crushed at once?
+What is the range of cup sizes that need to be crushed?
+Is there a need for seperate storage for crushed cups?
+Should the machine function automatically or manually?
+Does the machine need to be portable?
+What should be the space limit for the machine?
+How much power should the machine consume?
+Is there a need for a backup power source?
+Should the machine be safe?
+Should the machine be easy to use?
+Should the machine be able to handle rough use and/or be rigid and durable?
+How much should the size of the cups be reduced to?
+	
+
+         
+
+
+
+
+       
+         🗸
+
+
+
+
+          🗸
+          🗸
+
+          🗸
+
+          🗸	         🗸
+
+            🗸
+
+
+
+
+
+
+
+ 🗸
+          
+          🗸	
+
+   
+        🗸
+
+        🗸
+
+      🗸 
+
+
+
+
+         🗸
+
+
+
+
+
+
+
 
 
 
