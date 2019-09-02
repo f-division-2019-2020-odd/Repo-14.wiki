@@ -55,6 +55,7 @@ https://youtu.be/AOgko7mZH1c
 
 # Components used:
 | SL. NO. | COMPONENTS USED | MECHANISMS | LINKS |
+|---------|-----------------|------------|-------|
 | 1. | Arduino UNO | Microcontroller | forum.arduino.cc |
 | 2. | DC Motors | Electromagnetic Induction. | mechatronics.com |
 | 3. | Battery | To store backup power using chemical energy. | mechatronics.com |
