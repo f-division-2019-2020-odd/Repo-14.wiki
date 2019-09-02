@@ -21,106 +21,21 @@ CANTEEN
 
 
 | QUESTIONS SUCH AS: | OBJECTIVES | CONSTRAINTS | FUNCTIONS |
-| ------------------ | ---------- | ----------- | --------- |
+| ------------------ |   :----:   |    :---:    |   :---:   |
 | What should be the final cost of the Cup crusher? |   | Yes |   |
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-QUESTIONS                             
-SUCH AS	
-OBJECTIVES	
-CONSTRAINTS	
-FUNCTIONS
-What should be the final cost of the 
-Cup crusher?
-How many cups should be crushed at once?
-What is the range of cup sizes that need to be crushed?
-Is there a need for seperate storage for crushed cups?
-Should the machine function automatically or manually?
-Does the machine need to be portable?
-What should be the space limit for the machine?
-How much power should the machine consume?
-Is there a need for a backup power source?
-Should the machine be safe?
-Should the machine be easy to use?
-Should the machine be able to handle rough use and/or be rigid and durable?
-How much should the size of the cups be reduced to?
+| How many cups should be crushed at once? |   | Yes |   |
+| What is the range of cup sizes that need to be crushed? |   |   | Yes |
+| Is there a need for seperate storage for crushed cups? |   |   | Yes |
+| Should the machine function automatically or manually? |   |   | Yes |
+| Does the machine need to be portable? | Yes |   |   |
+| What should be the space limit for the machine? |   | Yes |   |
+| How much power should the machine consume? |   | Yes |   |
+| Is there a need for a backup power source? |   |   | Yes |
+| Should the machine be safe? | Yes |   |   |
+| Should the machine be easy to use? | Yes |   |   |
+| Should the machine be able to handle rough use and/or be rigid and durable? | Yes |   |   |
+| How much should the size of the cups be reduced to? | Yes |   |   |
 	
-
-         
-
-
-
-
-       
-         🗸
-
-
-
-
-          🗸
-          🗸
-
-          🗸
-
-          🗸	         🗸
-
-            🗸
-
-
-
-
-
-
-
- 🗸
-          
-          🗸	
-
-   
-        🗸
-
-        🗸
-
-      🗸 
-
-
-
-
-         🗸
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## 1.1- Objectives: 
 1.	The machine should efficiently crush the cups.
 2.	The machine should be affordable.
