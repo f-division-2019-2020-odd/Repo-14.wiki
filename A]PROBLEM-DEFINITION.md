@@ -43,6 +43,7 @@ CANTEEN
 4.	The machine must be Safe to use.
 5.	It should be durable.
 
+
 # Priority table
 |   | EFFICIENCY | EASY TO USE | COST | SAFETY | TOTAL |
 |---|------------|-------------|------|--------|-------|
@@ -58,6 +59,7 @@ CANTEEN
 3.	The machine should not consume more than 50 watts.
 4.	Machine should not be more than 2ft*2ft*2ft in size.
 5.      Machine should not weigh more than 8 kg.
+
 
 ## 1.4-FUNCTIONS:
 1.	The machine should be able to crush a wide range of cup sizes.
