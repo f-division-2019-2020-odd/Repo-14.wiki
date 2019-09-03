@@ -16,14 +16,13 @@ CANTEEN
 CANTEEN
 
 
-| QUESTIONS SUCH AS: | OBJECTIVES | CONSTRAINTS | FUNCTIONS |
-| ------------------ |   :----:   |    :---:    |   :---:   |
-| What should be the final cost of the Cup crusher? | - | Yes | - |
-| How many cups should be crushed at once? | - | Yes | - |
-| What is the range of cup sizes that need to be crushed? | - | - | Yes |
-| Is there a need for seperate storage for crushed cups? | - | - | Yes |
-| Should the machine function automatically or manually? | - | - | Yes |
-| Does the machine need to be portable? | Yes | - | - |
+| QUESTIONS SUCH AS: | ANSWERS | OBJECTIVES | CONSTRAINTS | FUNCTIONS |
+| ------------------ |   :----:   |    :---:    |   :---:   | :-----: |
+| What should be the cost of the  Cup crusher? | Not more than Rs.5000 | - | Yes | - |
+| How many cups should be crushed at once? | 3 | - | Yes | - |
+| Flexible range of cup sizes to be crushed? | Yes | - | - | Yes |
+| Should the machine function automatically? | Yes | Yes | - | - |
+| Does the machine need to be portable? | Yes | Yes | - | - |
 | What should be the space limit for the machine? | - | Yes | - |
 | How much power should the machine consume? | - | Yes | - |
 | Is there a need for a backup power source? | - | - | Yes |
