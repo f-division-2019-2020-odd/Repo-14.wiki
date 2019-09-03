@@ -58,7 +58,7 @@ CANTEEN
 2.	At least 10 cups to be crushed per batch.
 3.	The machine should not consume more than 50 watts.
 4.	Machine should not be more than 2ft*2ft*2ft in size.
-5.      Machine should not weigh more than 8 kg.
+5.  Machine should not weigh more than 8 kg.
 
 
 ## 1.4-FUNCTIONS:
@@ -66,7 +66,7 @@ CANTEEN
 2.	The crushed cups must be pushed into a storage facility so that the consecutive cups be crushed properly.
 3.	The machine should have both automatic and manual functionality.
 4.	The machine should have a backup power facility so that it can work even in case of a power failure.
-5.      The vibrations produced should be dampened.
+5.  The vibrations produced should be dampened.
 
 
 # Revised problem definition:
