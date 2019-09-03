@@ -52,30 +52,6 @@ CANTEEN
 | SAFETY | 01 | 01 | 01 | **** | 03 |
 |   |   |   |   | **TOTAL  =** | **06**|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## 1.3-Constraints:
 1.	Machine should be Affordable. The cost should not exceed Rs. 5000.
 2.	At least 10 cups to be crushed per batch.
