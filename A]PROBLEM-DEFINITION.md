@@ -58,6 +58,7 @@ CANTEEN
 3.	The machine should not consume more than 50 watts.
 4.	Machine should not be more than 2ft*2ft*2ft in size.
 5.      Machine should not weigh more than 8 kg.
+
 ## 1.4-FUNCTIONS:
 1.	The machine should be able to crush a wide range of cup sizes.
 2.	The crushed cups must be pushed into a storage facility so that the consecutive cups be crushed properly.
