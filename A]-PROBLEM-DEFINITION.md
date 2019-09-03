@@ -40,11 +40,11 @@ CANTEEN
 
 
 # Priority table
-|   | EFFICIENCY | EASY TO USE | COST | SAFETY | TOTAL |
+|   | AUTOMATIC | EASY TO USE | PORTABLE | SAFETY | TOTAL |
 |---|------------|-------------|------|--------|-------|
-| EFFICIENCY | **** | 01 | 01 | 00 | 02 |
+| AUTOMATIC | **** | 01 | 01 | 00 | 02 |
 | EASE OF USE | 00 | **** | 00 | 00 | 00 |
-| COST | 00 | 01 | **** | 00 | 01 |
+| PORTABLE | 00 | 01 | **** | 00 | 01 |
 | SAFETY | 01 | 01 | 01 | **** | 03 |
 |   |   |   |   | **TOTAL  =** | **06**|
 
