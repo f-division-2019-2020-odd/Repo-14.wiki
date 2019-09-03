@@ -7,9 +7,9 @@
 ***
 
 
-|    | NAME | ROLL NO. |
-|----| :--: | :------: |
+|  SL. NO.  | NAME | ROLL NO. |
+| :-------: | :--: | :------: |
 | 1. | VARUN M HOSAMANI | 622 |
-| 1. | CHIDANAND S MATHPATI | 605 |
+| 2. | CHIDANAND S MATHPATI | 605 |
 | 3. | RAHUL AIHOLE | 643 |
 | 4. | MAX MASCARENHAS | 610 |
