@@ -70,7 +70,7 @@ CANTEEN
 
 
 # Revised problem definition:
-Automated crushing machine is required for canteen to decrease the volume of the cups during transportation for recycling. Designing a cup crusher of high functionality,easy to handle,economically affordable,and a eco-friendly product. Make sure that the device consumes low power and requires less,easy to use,and with perfect finish. The cup crusher should be made  within  affordable cost,and should be easy to use,the client wants the device to be set up within a cost of 5000/ and w.r.t  efficiency a minimum of 10cups  should be crushed per batch ,the maximum power supply  that can be supplied is of 50 watts ,the machine should be functioning within this limit of power supply and the crusher should occupy within a space of 2*ft 2*ft 2ft.
+Automated crushing machine is required for canteen to decrease the volume of the cups during transportation for recycling. Designing a cup crusher of high functionality,easy to handle,economically affordable,and a eco-friendly product. Make sure that the device consumes low power and requires less,easy to use,and with perfect finish. The cup crusher should be made  within  affordable cost,and should be easy to use,the client wants the device to be set up within a cost of 5000/ and w.r.t  efficiency a minimum of 10cups  should be crushed per batch ,the maximum power supply  that can be supplied is of 50 watts ,the machine should be functioning within this limit of power supply and the crusher should occupy within a space of 2ft* 2ft* 2ft*.
 ![](https://www.stedman-machine.com/images/buckets/grand-slam1.jpg)
 
           
