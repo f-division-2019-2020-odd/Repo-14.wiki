@@ -57,7 +57,7 @@ CANTEEN
 1.	Machine should be Affordable. The cost should not exceed Rs. 5000.
 2.	At least 10 cups to be crushed per batch.
 3.	The machine should not consume more than 50 watts.
-4.	Machine should not be more than 2ft*2ft*2ft in size.
+4.	Machine should not be more than 2ft* 2ft* 2ft in size.
 5.  Machine should not weigh more than 8 kg.
 
 
