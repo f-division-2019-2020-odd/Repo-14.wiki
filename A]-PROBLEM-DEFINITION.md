@@ -23,13 +23,10 @@ CANTEEN
 | Flexible range of cup sizes to be crushed? | Yes | - | - | Yes |
 | Should the machine function automatically? | Yes | Yes | - | - |
 | Does the machine need to be portable? | Yes | Yes | - | - |
-| What should be the space limit for the machine? | - | Yes | - |
-| How much power should the machine consume? | - | Yes | - |
-| Is there a need for a backup power source? | - | - | Yes |
-| Should the machine be safe? | Yes | - | - |
-| Should the machine be easy to use? | Yes | - | - |
-| Should the machine be able to handle rough use and/or be rigid and durable? | Yes | - | - |
-| How much should the size of the cups be reduced to? | Yes | - | - |
+| What should be the space limit for the machine? | Not more than 2* 2* 2 ft in size | - | Yes | - |
+| Should the machine be safe? | Yes | Yes | - | - |
+| Should the machine be easy to use? | Yes | Yes | - | - |
+| Should the machine be durable? | Yes | Yes | - | - |
 	
 ## 1.1- Objectives: 
 1.	The machine should efficiently crush the cups.
