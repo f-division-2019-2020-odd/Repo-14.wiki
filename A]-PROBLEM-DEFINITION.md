@@ -56,7 +56,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 ## Version 1.2
 Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h).
 
-# FUNCTIONS:
+# Functions:
 
 1. The machine should dispense the cups automatically.
 2. The machine should be designed for indoor use.
