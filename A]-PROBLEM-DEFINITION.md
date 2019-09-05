@@ -23,7 +23,7 @@ CANTEEN
 | Should the machine be safe? | Yes | Yes | - | - |
 | Should the machine be easy to use? | Yes | Yes | - | - |
 | Should the machine be durable? | Yes | Yes | - | - |
-| Should it be designed for indoor use? | Yes | Yes | - | - | 
+| Should it be designed for indoor use? | Yes | - | - | Yes | 
 	
 #  Objectives: 
 1.	The machine should be automatic.
