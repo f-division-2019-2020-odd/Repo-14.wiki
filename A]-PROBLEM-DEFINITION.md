@@ -28,7 +28,8 @@ CANTEEN
 | Should it be designed for indoor use? | Yes | - | - | Yes | 
 | Should the machine display the number of cups crushed? | Yes | - | - | Yes |	
 | Should the machine alert the user after crushing the cups? | Yes | - | - | Yes |
- Objectives: 
+
+ # Objectives: 
 1.	The machine should be automatic.
 2.	The machine should be easy to use.
 3.	The machine must be Safe to use.
