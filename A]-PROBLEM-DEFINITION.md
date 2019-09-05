@@ -20,12 +20,15 @@ CANTEEN
 | Should the machine function automatically? | Yes | Yes | - | - |
 | Does the machine need to be portable? | Yes | Yes | - | - |
 | What should be the size of the machine? | Not more than 2* 2* 2 ft(l,b,h) in size | - | Yes | - |
+| Should the machine have storage facility for the crushed cups? | Yes | - | - | Yes |
 | Should the machine be safe? | Yes | Yes | - | - |
 | Should the machine be easy to use? | Yes | Yes | - | - |
+| Should the machine have a conveyor system to transport crushed cups? | Yes | - | - | Yes |
 | Should the machine be durable? | Yes | Yes | - | - |
 | Should it be designed for indoor use? | Yes | - | - | Yes | 
 | Should the machine display the number of cups crushed? | Yes | - | - | Yes |	
-#  Objectives: 
+| Should the machine alert the user after crushing the cups? | Yes | - | - | Yes |
+ Objectives: 
 1.	The machine should be automatic.
 2.	The machine should be easy to use.
 3.	The machine must be Safe to use.
