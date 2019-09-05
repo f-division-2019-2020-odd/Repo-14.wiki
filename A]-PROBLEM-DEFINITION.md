@@ -58,12 +58,12 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 2. The machine should be designed for indoor use.
 3. The machine should display the number of cups crushed.
 4. The machine should alert the user after crushing the cups.
-5. The machine should have a conveyor to transport cups into the storage facility.
+5. The machine should have a conveyor to transport crushed cups into the storage facility.
 6. The crushed cups must be pushed into a storage facility so that the consecutive cups be crushed properly.
 
 # Revised problem definition:
 ## Version 1.3
-Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). When the cups are crushed, they should be pushed into a proper storage facility and the machine should dispense the cups automatically. The unpleasant vibrations and sounds if any, should be dampened. The machine should keep count of the number of cups crushed and alert the user after the process ends. also, the machine should have a conveyor to send the crushed cups directly to the storage unit.
+Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). The machine should dispense the cups automatically,should be designed for indoor use,should display the number of cups crushed,should alert the user after crushing the cups and it should have a conveyor to transport crushed cups into a storage facility .
           
     
 
