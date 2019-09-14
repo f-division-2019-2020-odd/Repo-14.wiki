@@ -7,4 +7,5 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 | ------ | ------ |
 | 1.ENERGY-Electricity | ENERGY-Sound,Heat |
 | 2.MATERIAL-Cups | MATERIAL-Crushed cups |
-| 3.DATA-Command | DATA-Alert the user ,Display number of cups crushed |
+| 3.DATA-Command | DATA-Alert the user ,Display cups crushed |
+
