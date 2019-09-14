@@ -24,4 +24,9 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 
 
 # MORPHOLOGICAL CHART
-
+| FUNCTION | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
+| ------ | ------ | ------ | ------ | ------ |
+| Intake of cups | Conveyor belt | Suction by pump | Spring push |   |
+| Display of cups crushed | Infrared sensor | Motion sensor |   |   |
+| Alert the user | Buzzer | Digital display | LED Blink |   |
+| Connectivity | Bluetooth | Cables | Internet |
