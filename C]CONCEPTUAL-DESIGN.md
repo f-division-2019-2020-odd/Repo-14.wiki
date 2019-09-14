@@ -9,3 +9,5 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 | 2.MATERIAL-Cups | MATERIAL-Crushed cups |
 | 3.DATA-Command | DATA-Alert the user ,Display cups crushed |
 
+![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/fa96c5fdd2bfc82b26df2070214af58fb87c2b7b/varun%201234.jpg)
+
