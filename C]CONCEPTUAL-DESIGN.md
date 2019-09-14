@@ -13,12 +13,13 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 ![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/fa96c5fdd2bfc82b26df2070214af58fb87c2b7b/varun%201234.jpg)
 
 # FUNCTIONS:
-   1.The machine should initialize cup crushing.
+   1.The system should accept input from user and initialize cup crushing.
 
-   2.The machine should crush cups.
+   2.The system should dispense cups from the place they are kept to the place of crushing.
 
-   3.The machine should dispense cups.
+   3.The system should record the number of cups crushed.
 
+   4.The system should alert the user after the process is complete.
    
 # FUNCTIONAL TREE:
 ![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/53b9190ff362d029cc792a3bd96e377fd4da74a3/varunft.jpg)
