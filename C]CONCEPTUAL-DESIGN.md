@@ -9,24 +9,29 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 | 2.MATERIAL-Cups | MATERIAL-Crushed cups |
 | 3.DATA-Command | DATA-Alert the user ,Display cups crushed |
 
-# BLACK BOX MODEL
+# BLACK BOX MODEL:
 ![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/fa96c5fdd2bfc82b26df2070214af58fb87c2b7b/varun%201234.jpg)
 
-# FUNCTIONS
+# FUNCTIONS:
    1.The machine should initialize cup crushing.
+
    2.The machine should crush cups.
+
    3.The machine should dispense cups.
-# FUNCTIONAL TREE
+
+   
+# FUNCTIONAL TREE:
+
+      
+
+# GLASS BOX REPRESENTATION: 
 
 
-# GLASS BOX REPRESENTATION 
 
-
-
-# MORPHOLOGICAL CHART
+# MORPHOLOGICAL CHART:
 | FUNCTION | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 | ------ | ------ | ------ | ------ | ------ |
-| Intake of cups | Conveyor belt | Suction by pump | Spring push |   |
-| Display of cups crushed | Infrared sensor | Motion sensor |   |   |
-| Alert the user | Buzzer | Digital display | LED Blink |   |
-| Connectivity | Bluetooth | Cables | Internet |
+| Intake of cups | Conveyor belt | Suction by pump | Spring push | - |
+| Display of cups crushed | Infrared sensor | Motion sensor | - | - |
+| Alert the user | Buzzer | Digital display | LED Blink | - |
+| Connectivity | Bluetooth | Cables | Internet | - |
