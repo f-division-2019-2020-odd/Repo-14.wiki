@@ -22,7 +22,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
    4.The system should alert the user after the process is complete.
    
 # FUNCTIONAL TREE:
-![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/53b9190ff362d029cc792a3bd96e377fd4da74a3/varunft.jpg)
+ 
       
 
 # GLASS BOX REPRESENTATION: 
