@@ -1,1 +1,3 @@
-GJJ
+# PROBLEM DEFINITION
+Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). The machine should dispense the cups automatically,should be designed for indoor use,should display the number of cups crushed,should alert the user after crushing the cups and it should have a conveyor to transport crushed cups into a storage facility .
+
