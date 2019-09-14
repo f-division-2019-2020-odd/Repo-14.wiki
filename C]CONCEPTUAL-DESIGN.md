@@ -12,3 +12,8 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 # BLACK BOX MODEL
 ![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/fa96c5fdd2bfc82b26df2070214af58fb87c2b7b/varun%201234.jpg)
 
+# FUNCTIONS
+1.The machine should dispense the cups automatically.
+2.The machine should display the number of cups crushed.
+3.The machine should alert the user after crushing the cups.
+4.The crushed cups must be pushed into a storage facility so that the consecative cups be crushed properly. 
