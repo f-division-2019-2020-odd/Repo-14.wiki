@@ -21,7 +21,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 
    
 # FUNCTIONAL TREE:
-
+![](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-14/53b9190ff362d029cc792a3bd96e377fd4da74a3/varunft.jpg)
       
 
 # GLASS BOX REPRESENTATION: 
