@@ -25,10 +25,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
   ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/Presentation2%20FT.jpg?raw=true)
 
 # GLASS BOX REPRESENTATION: 
-
-![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/Untitled%20-%20Paint%2015-09-2019%2000_28_55%20(2).png?raw=true)
-
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/github3%20-%20Paint%2015-09-2019%2001_00_28%20(2).png?raw=true)
 # MORPHOLOGICAL CHART:
 | FUNCTION | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 | ------ | ------ | ------ | ------ | ------ |
