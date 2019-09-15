@@ -22,9 +22,8 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
    4.The system should dispense cups.
 
    
-
-   
 # FUNCTIONAL TREE:
+![]( https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/FUNCTIONAL%20TREE%202019-09-15%20185428.jpg?raw=true)
   
 # GLASS BOX REPRESENTATION: 
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/git4%20-%20Paint%2015-09-2019%2009_28_21%20(2).png?raw=true)
@@ -32,7 +31,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 # MORPHOLOGICAL CHART:
 | FUNCTION | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 | ------ | ------ | ------ | ------ | ------ |
-| Intake of cups | Conveyor belt | Suction by pump | Spring push | - |
-| Display of cups crushed | Infrared sensor | Motion sensor | - | - |
+| Initialize crushing | Button | Remote control | wireless | - |
+| Crushing cups | Hydraulic press | Rotating blades | Rack and pinion gear | Nut and bolt |
+| Intake and dispensing | Conveyor belt | Suction by pump | Spring push | - |
 | Alert the user | Buzzer | Digital display | LED Blink | - |
-| Connectivity | Bluetooth | Cables | Internet | - |
