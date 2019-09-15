@@ -1,5 +1,5 @@
 # PROBLEM DEFINITION
-Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). The machine should dispense the cups automatically,should be designed for indoor use,should display the number of cups crushed,should alert the user after crushing the cups and it should have a conveyor to transport crushed cups into a storage facility .
+Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). The machine should dispense the cups automatically,should crush the cups,should display the number of cups crushed,should alert the user after crushing the cups and it should have a conveyor to transport crushed cups into a storage facility .
 
 ***
 
@@ -15,11 +15,14 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 # FUNCTIONS:
    1.The system should accept input from user and initialize cup crushing.
 
-   2.The system should dispense cups from the place they are kept to the place of crushing.
+   2.The machine should crush the cups.
 
-   3.The system should record the number of cups crushed.
+   3.The system should display the number of cups crushed.
 
-   4.The system should alert the user after the process is complete.
+   4.The system should dispense cups.
+
+   
+
    
 # FUNCTIONAL TREE:
   ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/Presentation2%20FT.jpg?raw=true)
