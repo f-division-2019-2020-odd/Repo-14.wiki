@@ -8,3 +8,11 @@
 | Safety | 3 |
 | Durability | 2 |
 
+# PUGH CHART
+| OBJECTIVES | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
+| ------ | ------ | ------ | ------ | ------ |
+| Automatic |        |       |         |       |
+| Ease of use |       |        |        |       |
+| Portable |      |      |       |        |
+| Safety |       |       |         |       |
+
