@@ -16,3 +16,30 @@
 | Portable |      |      |       |        |
 | Safety |       |       |         |       |
 
+| DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+| --- | --- | --- | --- |
+| 1 |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+
+| DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+| --- | --- | --- | --- |
+| 2 |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+
+| DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+| --- | --- | --- | --- |
+| 3 |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+
+| DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+| --- | --- | --- | --- |
+| 4 |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
+|   |     |       |        |
