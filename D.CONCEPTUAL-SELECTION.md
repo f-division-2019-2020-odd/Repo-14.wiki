@@ -1,1 +1,0 @@
-# Weightage of stated objectives
