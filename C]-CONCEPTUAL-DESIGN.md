@@ -35,3 +35,14 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 | Crushing cups | Hydraulic press | Rotating blades | Rack and pinion gear | Nut and bolt |
 | Intake and dispensing | Conveyor belt | Suction by pump | Spring push | - |
 | Alert the user | Buzzer | Digital display | LED Blink | - |
+
+CONCEPT 1
+
+
+CONCEPT 2
+
+
+CONCEPT 3
+
+
+CONCEPT 4
