@@ -23,33 +23,33 @@ The best concept selected is design idea 2
 
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | --- | --- | --- | --- |
-| 1 | Automatic |       |        |
-|   | Ease of use | - | As the input of cups is near to the crushing panel and design 1 has long blades ,it is less easy to use. |
-|   | Portable |       |        |
-|   | Safety | - | As design 1 has exposed sharp edges and freely moving,it is less safe to use. |  
+| 1 | Automatic | 0 | Datum |
+|   | Ease of use | 0 | Datum |
+|   | Portable | 0 | Datum |
+|   | Safety | 0 | Datum |  
 
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | --- | --- | --- | --- |
-| 2 | Automatic | ++ |        |
-|   | Ease of use | ++ | Easy input method,easy operation with LED indicating operations. |
+| 2 | Automatic | 16 | since datum involves complex machinery as compared to design 2 ,the objective of achieving automatic operation is easy in design 2 |
+|   | Ease of use | 12 |design 2 has  Easy input method,easy operation with LED indicating systems. |
 |   | Portable | 0 | Both datum and design 2 are of same size and masses,portability is same for both. |
-|   | Safety | + | Datum needs to always stretch and roll back the belt which is less durable than design 2. |  
+|   | Safety | 3 | the datum has long exposed blades while design 2 has compact system and no exposed sharp components making it safer to use . |  
 
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | --- | --- | --- | --- |
-| 3 | Automatic |       |        |
-|   | Ease of use | -- | Design 3 has a input system which exposes user to the crushing teeths . |
-|   | Portable |       |        |
-|   | Safety | 0 | Since it is compact and no free movement of parts is observed , it is safe as datum. | 
+| 3 | Automatic | -8 |    Design 3 has complex machinery movements and requires more number of commands for funtioning hence difficult to acheive automatic functionality . |
+|   | Ease of use | 0 | Design 3 has a input system which exposes user to the crushing teeths and hencee not easier to use. |
+|   | Portable | 4 |   design 3 is smaller in size compared to datum and compact hence portable  |
+|   | Safety | -6 | Since it has sharp teeths and gears exposed, it is not  safe as datum. | 
 
 
 
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | --- | --- | --- | --- |
-| 4 | Automatic |       |        |
-|   | Ease of use |       |        |
-|   | Portable |       |        |
-|   | Safety |       |       |  
+| 4 | Automatic | 0 | both datum and design 4 are similar in mechanical components and require similar commands hence automatic function is of same level. |
+|   | Ease of use | -6 |   Design 4 has complex  machinery  and user may find difficulty in  operating as compared to datum   |
+|   | Portable | 0 |  Mass,components,and space required  for datum and Design 4 are similar hence equally portable   |
+|   | Safety | -3 |   in Design 4 the long belts used are near to user interaction and hence less safe than datum.    |  
 
 
  
