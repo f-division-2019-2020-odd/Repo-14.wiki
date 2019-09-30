@@ -30,10 +30,10 @@ The best concept selected is design idea 2
 
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | --- | --- | --- | --- |
-| 2 | Automatic |       |        |
+| 2 | Automatic | ++ |        |
 |   | Ease of use | ++ | Easy input method,easy operation with LED indicating operations. |
-|   | Portable |       |        |
-|   | Safety | + | Datum needs to always strech and roll back the belt which is less durable than design 2. |  
+|   | Portable | 0 | Both datum and design 2 are of same size and masses,portability is same for both. |
+|   | Safety | + | Datum needs to always stretch and roll back the belt which is less durable than design 2. |  
 
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | --- | --- | --- | --- |
