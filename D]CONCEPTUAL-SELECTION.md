@@ -55,12 +55,72 @@ DESIGN 2
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/final%20one.jpeg)
 
 # COMPONENT HIERARCHY
-1.
-2.
-3.Conveyor
-4.Sensor
+ 1.Crushing Arm
+ 2.Nut and Bolt
+ 3.Conveyor
+ 4.Sensor
 
 # SUBSYSTEM LIST
 
  
+
+
+
+# SYSTEM INTERACTION DETAIL TABLE
+Interaction details material interactions solids there is a change in a state from one subsystem to other.
+
+Energy interactions:Electrical energy, in the process of crushing cups is converted into mechanical energy.
+
+Data interactions:Signals (displaying the number of cups crushed,alerting the user etc)that must be processed from one subsystem to next subsystem.
+
+Spacial interaction:Geometrical dimensions proper working and tolerance to different conditios.
+
+## Initialising The Process
+
+| INTERACTION | PUT A CUP | SENSE A CUP |
+| ------ | ------ | ------ |
+| Energy interaction | No | Yes |
+| Data interaction | No | Yes |
+| Material interaction | Yes | Yes |
+|Spatial interaction | Yes | Yes |
+
+To put a cup in the machine so that it could sense and start the operation material interaction is required.
+To sense a cup and transmit the data,data interaction takes place.Energy interactions are required only to run the sensor. Spatial interactions are also necessary.
+
+## Crushing Process
+
+| INTERACTION | PUT A CUP | SENSE A CUP |
+| ------ | ------ | ------ |
+| Energy interaction | Yes | Yes |
+| Data interaction | No| Yes |
+| Material interaction | Yes | No |
+|Spatial interaction | Yes | Yes |
+
+To start the crushing machine energy is needed so energy interaction is necessary and to run the display energy is needed.
+Data interactions are necessary for transmitting the information.Material interactions are there for crushing.
+spatial interactions takes place in both crushing and indicating process.
+
+
+## Displaying 
+
+| INTERACTION | PUT A CUP | SENSE A CUP |
+| ------ | ------ | ------ |
+| Energy interaction | Yes | Yes |
+| Data interaction | Yes| Yes |
+| Material interaction | No | Yes |
+|Spatial interaction | No | No |
+
+To display the statistics and alerting the user energy interaction is very much necessary.To display the statistics the data interactions is necessary.The material interactions are obviously necessary for both displaying the statistics and alerting the user.Spatial interactions are necessary for both displaying the statistics and alerting the user.
+
+## Dispensing 
+
+| INTERACTION | PUT A CUP | SENSE A CUP |
+| ------ | ------ | ------ |
+| Energy interaction | Yes | Yes |
+| Data interaction | Yes| Yes |
+| Material interaction | No | Yes |
+|Spatial interaction | No | No |
+
+To dispense the crushed cups energy interaction is very much necessary.To dispense the cups the data interactions is necessary.The material interactions and Spatial interactions are also necessary for dispensing of the cups.
+
 
