@@ -54,6 +54,13 @@ The best concept selected is design idea 2
 DESIGN 2
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/final%20one.jpeg)
 
+# COMPONENT HIERARCHY
+1.
+2.
+3.Conveyor
+4.Sensor
+
+# SUBSYSTEM LIST
 
  
 
