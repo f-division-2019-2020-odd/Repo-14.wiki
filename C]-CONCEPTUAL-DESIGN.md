@@ -40,8 +40,7 @@ CONCEPT 1
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/20190930_114641.jpeg)
 
 CONCEPT 2
-![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/20190930_114738.jpeg)
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/final%20one.jpeg)
 CONCEPT 3
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/20190930_114810.jpeg)
 
