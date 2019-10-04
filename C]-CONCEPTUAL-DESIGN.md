@@ -37,7 +37,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 | Alert the user | Buzzer | Digital display | LED Blink | - |
 
 CONCEPT 1
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/20190930_114641.jpeg)
 
 CONCEPT 2
 
