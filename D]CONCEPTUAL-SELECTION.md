@@ -51,6 +51,9 @@ The best concept selected is design idea 2
 |   | Portable | 0 |  Mass,components,and space required  for datum and Design 4 are similar hence equally portable   |
 |   | Safety | -3 |   in Design 4 the long belts used are near to user interaction and hence less safe than datum.    |  
 
+DESIGN 2
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/final%20one.jpeg)
+
 
  
 
