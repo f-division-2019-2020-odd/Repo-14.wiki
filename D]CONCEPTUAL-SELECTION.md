@@ -55,10 +55,14 @@ DESIGN 2
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/final%20one.jpeg)
 
 # COMPONENT HIERARCHY
- 1.Crushing Arm
- 2.Nut and Bolt
- 3.Conveyor
- 4.Sensor
+
+  1.Crushing Arm
+
+  2.Nut and Bolt
+
+  3.Conveyor
+
+  4.Sensor
 
 # SUBSYSTEM LIST
 
@@ -73,9 +77,9 @@ Energy interactions:Electrical energy, in the process of crushing cups is conver
 
 Data interactions:Signals (displaying the number of cups crushed,alerting the user etc)that must be processed from one subsystem to next subsystem.
 
-Spacial interaction:Geometrical dimensions proper working and tolerance to different conditios.
+Spacial interaction:Geometrical dimensions proper working and tolerance to different conditions.
 
-## Initialising The Process
+## Initializing The Process
 
 | INTERACTION | PUT A CUP | SENSE A CUP |
 | ------ | ------ | ------ |
@@ -91,7 +95,7 @@ To sense a cup and transmit the data,data interaction takes place.Energy interac
 
 | INTERACTION | PUT A CUP | SENSE A CUP |
 | ------ | ------ | ------ |
-| Energy interaction | Yes | Yes |
+| Energy interaction | Yes | Yes 
 | Data interaction | No| Yes |
 | Material interaction | Yes | No |
 |Spatial interaction | Yes | Yes |
