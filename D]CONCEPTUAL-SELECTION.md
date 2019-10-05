@@ -54,15 +54,15 @@ The best concept selected is design idea 2
 DESIGN 2
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/final%20one.jpeg)
 
-# COMPONENT HIERARCHY
+# LIST OF SUB SYSTEMS
 
-  1.Crushing Arm
+1.Initializing crushing
 
-  2.Nut and Bolt
+2.Crushing
 
-  3.Conveyor
+3.Displaying
 
-  4.Sensor
+4.Dispensing cups
 
 # SUBSYSTEM LIST
 
@@ -128,4 +128,17 @@ To display the statistics and alerting the user energy interaction is very much 
 
 To dispense the crushed cups energy interaction is very much necessary.To dispense the cups the data interactions is necessary.The material interactions and Spatial interactions are also necessary for dispensing of the cups.
 
+# COMPONENTS HIERARCHY
+
+| SL.NO | COMPONENTS | APPROX COST |
+| ------ | ------ | ------ |
+| 1. | Arduino mega 2560 | 900/- |
+| 2. | DC MOTORS | 450/- |
+| 3. | Wooden boards | 500/- |
+| 4. | Conveyor Belt | 300/- |
+| 5. | Storage container | 100/- |
+| 6. | LED Display | 150/- |
+| 7. | Sensors | 200/- |
+| 8. | Linkage bars | 400/- |
+| 9. | Other parts | 500/- |
 
