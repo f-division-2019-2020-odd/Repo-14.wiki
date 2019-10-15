@@ -1,3 +1,6 @@
+# BILL OF MATERIALS(BOM)
+
+
 | SL NO | PART NAME | MATERIALS WITH WHICH THE PART IS MADE OF | DESCRIPTION ABOUT PART | QUANTITY REQUIRED | FABRICATION PROCESS NEEDED IF |
 | --- | --- | --- | --- | --- | --- |
 | 1. | Microcontroller  | Aurdino mega | AT2560 | 1 |
