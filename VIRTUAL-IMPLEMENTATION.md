@@ -2,7 +2,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 1. | Microcontroller  | Aurdino mega | AT2560 | 1 |
 | 2. | DC MOTOR | - | 60 RPM | 1 |
-| 3. | HOUSING OF MICRO CONTROLLER | ACRYLIC SHEET | 10*10*10CM | 1 |
+| 3. | HOUSING OF MICRO CONTROLLER | ACRYLIC SHEET | 10*10*10 CM | 1 |
 | 4. | LED | - | 5V LED | 1 | - |
 | 5. | RACK AND PINION | PLASTIC | - | 1 | - |
 | 6. | CONVEYOR BELT | RUBBER | - | 1 | - |
