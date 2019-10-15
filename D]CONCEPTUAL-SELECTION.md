@@ -74,11 +74,19 @@ DESIGN 2
 # SYSTEM INTERACTION DETAIL TABLE
 Interaction details material interactions solids there is a change in a state from one subsystem to other.
 
-Energy interactions:Electrical energy, in the process of crushing cups is converted into mechanical energy.
+## Energy interactions:
+Electrical energy, in the process of crushing cups is converted into mechanical energy.
 
-Data interactions:Signals (displaying the number of cups crushed,alerting the user etc)that must be processed from one subsystem to next subsystem.
+## Data interactions:
+Signals (displaying the number of cups crushed,alerting the user etc)that must be processed from one subsystem to next subsystem.
 
-Spacial interaction:Geometrical dimensions proper working and tolerance to different conditions.
+## Material interactions :
+In the crusher we are crushing plastic cups.Initially they will be present in their proper size but once they are crushed their volume will reduce,but not their state.So after crushing only the size of the cup is going to reduce.So there is no change in the state of from one subsystem to another.
+
+## Spacial interaction:
+Geometrical dimensions proper working and tolerance to different conditions.
+
+
 
 ## Initializing The Process
 
