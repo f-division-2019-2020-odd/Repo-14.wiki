@@ -26,7 +26,7 @@
 # Sub system 3-DISPLAY
 ## 3D MODEL
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%203.png?raw=true)
 ## CIRCUIT DIAGRAM
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/display%20sub%203.png)
 
