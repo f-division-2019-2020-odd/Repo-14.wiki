@@ -1,7 +1,7 @@
 # Sub system 1-INITIALIZE 
 ## 3D MODEL
 
-
+https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%201.png?raw=true
 ## CIRCUIT DIAGRAM
 
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/initialise%20sub%201.png)
