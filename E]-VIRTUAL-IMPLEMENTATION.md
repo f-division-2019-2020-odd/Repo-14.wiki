@@ -28,7 +28,7 @@
 
 
 ## CIRCUIT DIAGRAM
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/display%20sub%203.png)
 
 
 ## FLOW CHART
