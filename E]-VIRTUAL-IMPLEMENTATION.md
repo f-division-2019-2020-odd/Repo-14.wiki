@@ -4,13 +4,12 @@
 
 ## CIRCUIT DIAGRAM
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/initialise%20sub%201.png)
 
 ## FLOW CHART
 
 
 # Sub system 2
-
 ## 3D MODEL
 
 
