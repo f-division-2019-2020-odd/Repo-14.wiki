@@ -38,7 +38,7 @@
 
 # Sub system 4-DISPENSE
 ## 3D MODEL
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%204.png?raw=true)
 
 ## CIRCUIT DIAGRAM
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/dispense%20sub%204.png)
