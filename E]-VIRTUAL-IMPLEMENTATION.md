@@ -1,4 +1,4 @@
-# Sub system 1
+# Sub system 1-INITIALIZE 
 ## 3D MODEL
 
 
@@ -9,7 +9,7 @@
 ## FLOW CHART
 
 
-# Sub system 2
+# Sub system 2-CRUSHING
 ## 3D MODEL
 
 
@@ -23,7 +23,7 @@
 
 
 
-# Sub system 3
+# Sub system 3-DISPLAY
 ## 3D MODEL
 
 
@@ -36,7 +36,7 @@
 
 
 
-# Sub system 4
+# Sub system 4-DISPENSE
 ## 3D MODEL
 
 
