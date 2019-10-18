@@ -1,54 +1,40 @@
 # Sub system 1-INITIALIZE 
 ## 3D MODEL
 
+## FLOW CHART
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%201.png?raw=true)
 ## CIRCUIT DIAGRAM
-
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/initialise%20sub%201.png)
-
-## FLOW CHART
-
 
 # Sub system 2-CRUSHING
 ## 3D MODEL
+
+
+## FLOW CHART
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%202.png?raw=true)
 
 ## CIRCUIT DIAGRAM
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/crushing%20sub%202.png)
 
+# Sub system 3-DISPLAY
+## 3D MODEL
 
 
 ## FLOW CHART
-
-
-
-
-# Sub system 3-DISPLAY
-## 3D MODEL
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%204.png?raw=true)
 
 ## CIRCUIT DIAGRAM
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/display%20sub%203.png)
 
+# Sub system 4-DISPENSER
+## 3D MODEL
 
 ## FLOW CHART
-
-
-
-
-# Sub system 4-DISPENSE
-## 3D MODEL
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%203.png?raw=true)
 
 
 ## CIRCUIT DIAGRAM
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/dispense%20sub%204.png)
-
-
-## FLOW CHART
-
-
-
 
 # ASSEMBLY
 ## 3D MODEL
