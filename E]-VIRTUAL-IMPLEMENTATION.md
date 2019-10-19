@@ -18,7 +18,7 @@
 
 # Sub system 3-DISPLAY
 ## 3D MODEL
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/display%20.jpeg)
 
 ## FLOW CHART
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%204.png?raw=true)
