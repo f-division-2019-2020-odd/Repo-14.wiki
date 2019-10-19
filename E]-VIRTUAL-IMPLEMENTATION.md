@@ -38,7 +38,7 @@
 
 # ASSEMBLY
 ## 3D MODEL
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/DISPLAY%20AND%20ALERT%20THE%20USER%20SUB%203.jpeg)
 ## CIRCUIT DIAGRAM
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/assembly.png)
 ## FLOW CHART
