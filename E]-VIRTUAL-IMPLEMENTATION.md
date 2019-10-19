@@ -8,7 +8,7 @@
 
 # Sub system 2-CRUSHING
 ## 3D MODEL
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/crushing%20.jpeg)
 
 ## FLOW CHART
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%202.png?raw=true)
