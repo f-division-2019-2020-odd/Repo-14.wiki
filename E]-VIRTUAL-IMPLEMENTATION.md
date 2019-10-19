@@ -1,6 +1,6 @@
 # Sub system 1-INITIALIZE 
 ## 3D MODEL
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/initialise.jpeg?raw=true)
 ## FLOW CHART
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/sub%201.png?raw=true)
 ## CIRCUIT DIAGRAM
