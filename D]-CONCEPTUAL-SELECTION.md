@@ -142,10 +142,10 @@ To dispense the crushed cups energy interaction is very much necessary.To dispen
 | ------ | ------ | ------ |
 | 1. | Arduino mega 2560 | 900/- |
 | 2. | DC MOTORS | 450/- |
-| 3. | Wooden boards | 500/- |
+| 3. | FOAM SHEETS | 500/- |
 | 4. | Conveyor Belt | 300/- |
 | 5. | Storage container | 100/- |
-| 6. | LED Display | 150/- |
+| 6. | LCD Display | 150/- |
 | 7. | Sensors | 200/- |
 | 8. | Linkage bars | 400/- |
 | 9. | Other parts | 500/- |
