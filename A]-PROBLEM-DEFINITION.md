@@ -50,11 +50,11 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 # Constraints:
 1.  The cost of the machine should not exceed Rs. 5000. 
 2.  Two cups to be crushed at once.
-3.  It should not take more than 10 seconds to crush 2 cups. 
+3.  It should not take more than 30 seconds to crush 2 cups. 
 4.  Machine should not be more than 2ft* 2ft* 2ft(l,b,h) in size.
 
 ## Version 1.2
-Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h).
+Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 30 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h).
 
 # Functions:
 
@@ -67,7 +67,7 @@ Design a safe cup crushing machine which is automatic, portable and easy to use.
 
 # Revised problem definition:
 ## Version 1.3
-Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 10 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). The machine should dispense the cups automatically,should be designed for indoor use,should display the number of cups crushed,should alert the user after crushing the cups and it should have a conveyor to transport crushed cups into a storage facility .
+Design a safe cup crushing machine which is automatic, portable and easy to use. The cost of the machine should not exceed 5000/- and should crush two cups at a time while taking a maximum of 30 seconds to crush two cups which should fit in a space of 2ft* 2ft* 2ft(l,b,h). The machine should dispense the cups automatically,should be designed for indoor use,should display the number of cups crushed,should alert the user after crushing the cups and it should have a conveyor to transport crushed cups into a storage facility .
           
     
 
