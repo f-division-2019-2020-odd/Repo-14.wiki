@@ -59,3 +59,6 @@
 | 8. | IR SENSOR | - | - | 2 | - |
 | 9. | WIRES | COPPER  | - | - | - |
 | 10. | NUTS AND BOLTS | STEELL | - | 10 | - |
+
+
+# Physical implementation
