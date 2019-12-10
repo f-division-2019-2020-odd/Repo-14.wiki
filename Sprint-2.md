@@ -13,16 +13,26 @@ Explanation: subsystem 1 and subsystem 2 are two dependent subsystems. so there 
 ## 4.Build system image:
 ![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/4.jpeg?raw=true)
 ## 5.PROGRAMME:
-void setup() { Serial.begin (9600); pinMode(in_1,OUTPUT) ; //Logic pins are also set as output pinMode(in_2,OUTPUT) ;
-
+void setup()
+{
+pinMode(8,OUTPUT);
+pinMode(9,OUTPUT);
 }
-
-void loop() { for(i=0;i<4;i++){ digitalWrite(in_1,HIGH) ; digitalWrite(in_2,LOW) ; delay(00) ;
-
-//For brake digitalWrite(in_1,HIGH) ; digitalWrite(in_2,HIGH) ; delay(00) ;
-
-//For Anti Clock-wise motion - IN_1 = LOW , IN_2 = HIGH digitalWrite(in_1,LOW) ; digitalWrite(in_2,HIGH) ; delay(3700) ;
-
-//For brake digitalWrite(in_1,HIGH) ; digitalWrite(in_2,HIGH) ; }
-
- 
+void loop()
+{
+int IR_STATE = digitalRead(10);
+if (IR_STATE == 0)
+{
+digitalWrite(8,LOW);
+digitalWrite(9,HIGH);
+delay(3400);
+digitalWrite(8,HIGH);
+digitalWrite(9,HIGH);
+delay(1200);
+digitalWrite(8,LOW);
+digitalWrite(9,HIGH);
+delay(4000);
+digitalWrite(8,HIGH);
+digitalWrite(9,HIGH);
+}
+}
