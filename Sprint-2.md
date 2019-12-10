@@ -11,7 +11,7 @@ Spatial interaction	yes	No
 Explanation: subsystem 1 and subsystem 2 are two dependent subsystems. so there will be interaction .Subsystem 1 will crush the cups so that it can be deformed to it's maximum limit.
 
 ## 4.Build system image:
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/4.jpeg?raw=true)
 ## 5.PROGRAMME:
 void setup() { Serial.begin (9600); pinMode(in_1,OUTPUT) ; //Logic pins are also set as output pinMode(in_2,OUTPUT) ;
 
