@@ -6,7 +6,7 @@ The fabrication of this Subsystem is mainly related with the working of ultrason
 The Sub-system 2 will detect the presence of cup in front of it by the help of ultrasonic sensor which sends the information to the Aurdino mega microcontroller,and through which DC motor begins to rotate after 4 complete rotations of the crankm the number of the cup crushed will be displayed on the LCD Screen and the number goes on increasing after each cup is crushed. This process keeps on continuing till the Aurdino is Reset.
 
 ## 4.BUILD SYSTEM IMAGE:
-
+![](https://github.com/f-division-2019-2020-odd/Repo-14/blob/master/DISPLAY.jpeg?raw=true)
 
 ## 5.PROGRAM:
 #include<LiquidCrystal.h> LiquidCrystal lcd(12,11,5,4,3,2);
