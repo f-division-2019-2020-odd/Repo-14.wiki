@@ -12,7 +12,12 @@ The Sub-system 2 will detect the presence of cup in front of it by the help of u
 #include<LiquidCrystal.h>
 LiquidCrystal lcd(11,12,7,6,5,4);
 int count = 0;
+void setup()
+{
 lcd.begin(16,2);
+}
+void loop()
+{
 if (IR_STATE == 0)
 {
 lcd.setCursor(0,0);
@@ -29,4 +34,9 @@ lcd.print("COUNT = ");
 count = count + 1;
 lcd.print(count);
 delay(1000);
+lcd.setCursor(0,0);
+lcd.clear();
+lcd.print("INSERT CUPS");
+delay(1000);
+}
 }
