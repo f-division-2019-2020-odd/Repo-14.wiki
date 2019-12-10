@@ -17,6 +17,7 @@ pinMode(15,OUTPUT);
 }
 void loop()
 {
+int IR_STATE = digitalRead(10);
 if (IR_STATE == 0)
 {
 digitalWrite(14,HIGH);
